@@ -4,7 +4,7 @@ An end-to-end Generative AI web application built with **Python**, **LangChain**
 
 ## 🚀 Live Demo
 
-> **Streamlit App URL:** *(Paste your deployed Streamlit Community Cloud URL here)*
+> **Streamlit App URL:** https://ai-student-career-analyzer.streamlit.app/
 
 ## 📌 Problem Statement & Objective
 
